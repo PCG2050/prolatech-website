@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Prola Tech</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="stylesheet" href="../bundle/css/index.css" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#000000">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../bundle/css/styles.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900|Nunito:200,300,400,600,700,800,900|Indie+Flower&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body class="plpBlogDetail">
+    <header>
+        <div class="lw">
+            <div class="cw flex row">
+                <div class="logo">
+                    <a href="index.html" class="block">
+                        <img src="../img/Final_Logo.svg" alt="prola logo" />
+                    </a>
+                </div>
+                <div class="hidden menuitems">
+                    <ul>
+                        <li> <a href="about.html" class="textblack inlineblock active" style="margin: bottom 50px;;">About</a></li>
+                        <li><a href="#" class="textblack inlineblock">Product</a>
+                            <ul style="background-color: #4285f4; margin-left: 20px;" onmouseover="this.style.color='background-color'">
+                                <li style="background-color:#4285f4; height: 0px;"><a href="https://prolaskool.com" target="_blank" class="textwhite" style="height:50px;padding-left: 14px;padding-right: 33px; width: 128px;background-color: #4285f4;padding-top: 17px; color:white ;">prolaskool</a>
+                                    <!-- <a href="https://prolaskool.com" 
+              onMouseOver="this.style.color='#0F0'"
+              onMouseOut="this.style.color='#00F'" >Text</a> -->
+                                </li>
+                            </ul>
+                        </li>
+                        <li><a href="services.html" class="textblack inlineblock">services </a></li>
+                        <li><a href="portfolio.html" class="textblack inlineblock ">Portfolio</a></li>
+                        <li> <a href="blog.html" class="textblack inlineblock">Blog</a></li>
+                        <li><a href="contact.html" class="textblack inlineblock">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hamburger">
+                <div class="menuicon flex">
+                    <span class="hu-icon barblue"></span>
+                    <span class="hd-icon barblack"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal">
+            <div class="overlay lw">
+                <div class="modalcontainer cw">
+                    <div class="modalheader">
+                        <div class="logo">
+                            <a href="index.html" class="inline-block">
+                                <img src="../img/Final_Logo_white.svg" alt="prola logo" />
+                            </a>
+                        </div>
+                    </div>
+                    <div class="modalbody">
+                        <div class="modelmenuitems">
+                            <a href="about.html" class="textwhite block">ABOUT US</a>
+                            <!-- <a href="http://prolaskool.com/" class="textwhite inlineblock" target="_blank">PRODUCTS</a> -->
+                            <script>
+                                function switchVisible() {
+                                    if (document.getElementById('Div1')) {
+
+                                        if (document.getElementById('Div1').style.display == 'none') {
+                                            document.getElementById('Div1').style.display = 'block';
+                                            document.getElementById('innermenu').style.display = 'none';
+                                        }
+                                        else {
+                                            document.getElementById('Div1').style.display = 'none';
+                                            // document.getElementById('Div2').style.display = 'block';
+                                        }
+                                    }
+                                }
+
+                                function switvhVisible2() {
+                                    if (document.getElementById('innermenu')) {
+
+                                        if (document.getElementById('innermenu').style.display == 'none') {
+                                            document.getElementById('innermenu').style.display = 'block';
+                                            // document.getElementById('Div2').style.display = 'none';
+                                        }
+                                        else {
+                                            document.getElementById('innermenu').style.display = 'none';
+                                            // document.getElementById('Div2').style.display = 'block';
+                                        }
+                                    }
+                                }
+                            </script>
+                            <style>
+                                #Div1 {
+                                    display: none;
+                                }
+
+                                #innermenu {
+                                    display: none;
+                                }
+                            </style>
+
+
+                            <a id="Button1" type="button" class="textwhite block"
+                                style="background-color: transparent; font-size: 24px; padding-left: 0px ; border:none; font-family:nunito, sans-serif; "
+                                onclick="switchVisible();">PRODUCT <i style="font-size:24px;"
+                                    class="fa">&#xf107;</i></a>
+                                    
+                            <a id="Div1" class="textwhite block addpadding" href="http://prolaskool.com/" onclick="switvhVisible2()">
+                                PROLASKOOL
+                                </a>
+                            <!-- <a id="innermenu" class="textwhite block addMargin" href="http://prolaskool.com/" target="_blank">PROLASKOOL</a> -->
+                            <a href="services.html" class="textwhite block">SERVICES</a>
+                            <a href="portfolio.html" class="textwhite block">PORTFOLIO</a>
+                            <a href="blog.html" class="textwhite block">BLOG</a>
+                            <a href="contact.html" class="textwhite block">CONTACT US</a>
+                        </div>
+                    </div>
+                    <div class="modalfooter">
+                        <div class="slab1">
+                            <p class="address">
+                                <b>Toll-Free Number:</b>
+                                18008890734
+                                <br>
+                                #7, 3rd floor, 12th Cross Road, 1st Phase, Ideal Homes Township, Near Global Village
+                                Tech Park, RR Nagar, Bengaluru, Karnataka 560098
+                            </p>
+                            <!-- <p class="number">+91 987 654 3210</p> -->
+                            <div class="sociallink">
+                                <!-- <a href=""><img src="" alt="" /></a> -->
+                                <!-- <a href=""><img src="" alt="" /></a> -->
+                                <!-- <a href=""><img src="" alt="" /></a> -->
+                                <!-- <a href=""><img src="" alt="" /></a> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="lw p1">
+            <div class="cw">
+                <h1 class="textwhite textcenter">Microsoft Cognitive Services | Language Understanding and Intelligence
+                    System (LUIS)</h1>
+            </div>
+        </div>
+        <div class="lw p2">
+            <div class="cw">
+                <div class="firstBox">
+                    <div class="blogDetailName">
+                        <p class="textblack bdHead lato">How to make applications understand human langugage</h1>
+                        <p class="textblack bdSecondaryDetail nunito">By Sagar Durgannavar, Prolatech</p>
+                    </div>
+
+                </div>
+                <div class="bdPara">
+                    <p class="para1">How often we get ourselves in a situation when you scream "Please understand me!"
+                        and there is absolute silence in the response
+                        (or "Could not understand that!" - if you are talking to a program!).</p>
+                    <div class="bdExplain">
+                        <div class="block1">
+
+                            <p class="blockPara">I once found myself in same situation when a customer started talking
+                                with my app and I had to tell her that my app
+                                does not understand your language. You must click buttons placed in it.
+                                "That's a boring app!" she said.</p>
+                        </div>
+                        <div class="block2">
+                            <div class="blockLeft">
+                                <div class="pheads">How do we make machine understand Human Language??</div>
+                                <p class="blockPara">
+                                    So here are few steps that can help your application understand human language. Lets
+                                    make our applications little more interesting.
+                                    <br><br>
+                                    LUIS is here to help! Relax!
+                                </p>
+                            </div>
+                            <div class="blockRight">
+                                <img src="../img/LUIS_Human_Language.jpg"
+                                    alt="About Language Understanding and Intelligence System">
+                            </div>
+                        </div>
+
+                        <div class="block3">
+                            <div class="pheads">Step 1 : What is LUIS?</div>
+                            <p class="blockPara">LUIS is a cloud based API service from Microsoft. You teach it, then it
+                                learns it, and then oolaa! it understands what your customer speaks!
+
+                                LUIS is "Language Understanding". I like to call it a baby whom I will teach how to
+                                understand the language!
+
+                                To know more on what is LUIS, check the below link.
+                                <a href="https://www.luis.ai/" target="_blank">What is LUIS?</a><br><br>
+                            </p>
+                        </div>
+                        <div class="block3">
+                            <div class="pheads">Step 2 : Let's Begin</div>
+                            <p class="blockPara">To make things easier, lets consider you are making an e-commerce
+                                application where a
+                                customer walks in and says "I want to buy red nike shoes". Your application needs to
+                                understand few things before
+                                it goes inside store room to find one.
+                                <br><br>
+
+                                1. What product customer is looking to buy?<br>
+                                <b>Ans:</b> Shoes<br><br>
+                                2. What color?<br>
+                                <b>Ans:</b> Red<br><br>
+                                3. What brand?<br>
+                                <b>Ans:</b> Nike<br><br>
+                            </p>
+
+
+                        </div>
+
+                        <div class="block3">
+                            <div class="pheads">
+                                Step 3 : Let's look at how we can get answers to above 3 questions from a single
+                                sentence using LUIS.</div>
+                            <p class="blockPara">I consider you have signed up/ logged in to LUIS dashboard. If not,
+                                please do it from below link<br><br>
+                                <a href="https://www.luis.ai/" target="_blank">Log In to LUIS</a>
+                            </p>
+                            <p class="blockPara">1. Create a new app
+                                <!-- <br><br> • Android, iOS, tvOS, and -->
+                                <!-- Mac applications on Mac<br><br> • Android, iOS, and tvOS applications on Windows<br><br>  -->
+                                <!-- In this section, we will learn common profiling scenarios, analyze, and optimize iOS and Android applications<br><br> -->
+                            </p>
+                            <div class="blockPara">
+                                <img src="../img/Create_new_app_Luis.jpg" alt="Create LUIS Application" width="30%">
+                            </div>
+                        </div>
+
+                        <div class="block3">
+                            <div class="pheads">There are couple of things you need to know before we go
+                                further.<br><br>
+                                <b>• Intents</b><br><br>
+
+                                <b>• Entities</b>
+                            </div>
+                            <p class="blockPara"><b>Intents</b> are the categories of user intentions.<br><br><br>
+
+                                In our scenario, we can define intents as follows:<br><br>
+                                a. Customer says <b>"I want to buy red nike shoes".</b><br>
+                                Intent will be let's call it <b>"PurchaseProduct".</b><br><br>
+                                b. Customer says <b>"I want to return a product that I bought".</b><br>
+                                Intent will be <b>"ReturnProduct".</b><br><br>
+                                c. Customer says <b>"I need more information about a product."</b><br>
+                                Intent will be <b>"CustomerCare".</b><br><br>
+
+                                In other words, Intents are the features that you provide in your app that a customer
+                                intents to use.<br><br>
+                                Let's create the same in LUIS.
+                                Click on "Create new intent"<br>
+                            </p>
+                            <div class="blockPara">
+                                <img src="../img/Intent.jpg" alt="LUIS- Intent" width="40%">
+                            </div>
+                        </div>
+                        <div class="block3">
+                            <div class="pheads">We will just focus on 1st intent- PurchaseProduct.</div>
+                            <p class="blockPara"><b>Entities</b> are the data that you want to extract from a sentence.
+
+                                In our scenario, we can define entities as follows:<br><br>
+                                <b>a. ProductType</b><br>
+                                <b>b. ProductColor</b><br>
+                                <b>c. ProductBrand</b> etc..<br><br>
+
+                                Let's create the same in LUIS.
+                                Click on "Entities" and "Create new entity"
+                            </p>
+
+                            <div class="blockPara">
+                                <img src="../img/Entity_Luis.jpg" alt="LUIS- Entities" width="40%">
+                            </div>
+                            <p class="blockPara">(Create all the other Entities here)</p><br><br>
+                            <div class="blockPara">
+                                <img src="../img/Entities_Luis.jpg" alt="LUIS- All Entities" width="60%">
+                            </div>
+                            <p class="blockPara">We are all set now.</p>
+
+                        </div>
+
+
+
+                        <div class="block3">
+                            <div class="pheads">
+                                Step 4: Let's start training our model.</div>
+                            <p class="blockPara">Here we start to teach our model. We type in sentences that we feel
+                                customer might say to buy a product.<br><br>
+
+                                Go back to <b>"Intents"</b> and click on the intent you have created
+                                (<b>"PurchaseProduct"</b> in this scenario).<br><br>
+                                Start typing in all the sentences (In LUIS world, these sentences are referenced to as
+                                <b>"Utterances"</b>).<br><br>
+                                Hit enter after each utterance. Keep patience and type as many utterances as you can.
+                                More the utterances,
+                                the better LUIS will learn. This will make your application more accurate in
+                                understanding your customer.<br><br>
+                            </p>
+
+                            <div class="blockPara">
+                                <img src="../img/utterances_Luis.jpg" alt="LUIS - Utterances" width="60%">
+                            </div>
+
+                            <p class="blockPara">Hover over each word that matters to you in each utterance and mark it
+                                with the appropriate entity.
+                                I call this as Entity Marking.</p>
+
+                            <div class="blockPara">
+                                <img src="../img/entitymarking_Luis.jpg" alt="LUIS- Entity Marking" width="60%">
+                            </div>
+
+
+                            <p class="blockPara">Once finished, your dashboard will look as shown below.</p>
+
+                            <div class="blockPara">
+                                <img src="../img/entitymarked_Luis.jpg" alt="Final LUIS Entities marked" width="60%">
+                            </div><br><br>
+
+                            <p class="blockPara">You can now click "Train" and get yourself a coffee!!
+                                Once your coffee is over and you get a green signal on the "Train" button, you can start
+                                typing in more utterances. <br>
+                                You will see "magic" that for few words, LUIS will automatically start tagging proper
+                                entities.
+                                If it has not, you can continue marking words with entities as you did earlier.</p><br>
+
+                            <p class="blockPara">LUIS is trying its best to get trained.
+                                Keep patience and you will see it keeps improving its understanding skills as time goes
+                                by.
+                                Once you are satisfied with your model, click on "Train" and "Publish".</p>
+
+                        </div>
+
+                        <div class="block3">
+                            <div class="pheads">
+                                Step 5: Testing</div>
+                            <p class="blockPara">You can use "Test" option to check working of your model.<br><br>
+
+                                Once ready, click on "Publish" and follow steps to publish your application.<br><br>
+
+                                You can use endpoints API to send utterances to your model from your client application.
+                                Endpoint API.<br></br>
+
+                                Send an utterance (customer's sentence) from client application to LUIS.
+                                Below is the JSON response you will get from LUIS.
+                            </p><br><br>
+                            <p class="blockPara">Example: Customer says "I want to buy red nike shoes"</p>
+
+                            <div class="blockPara bgblack">
+                                <code class="textwhite">
+
+									{<br>
+										  "query": "I want to buy red nike shoes.",
+										  "topScoringIntent": {
+											"intent": "PurchaseProduct",
+											"score": 0.99
+										  },<br>
+										  "entities": [<br>
+											{
+											  "entity": "red",
+											  "type": "ProductColor",
+											  "startIndex": xx,
+											  "endIndex": xx,
+											  "score": 0.98
+											},<br>
+											{
+											  "entity": "nike",
+											  "type": "ProductBrand",
+											  "startIndex": xx,
+											  "endIndex": xx,
+											  "score": 0.98
+											},<br>
+											{
+											  "entity": "shoes",
+											  "type": "ProductType",
+											  "startIndex": xx,
+											  "endIndex": xx,
+											  "score": 0.98
+											}<br>
+										  ]<br>
+									}
+									
+									<br>
+                                </code>
+                            </div>
+
+
+                            <p class="blockPara">Now your application understands below things:<br><br>
+                                1. What product customer is looking to buy?<br>
+                                Ans: Shoes<br><br>
+                                2. What color?<br>
+                                Ans: Red<br><br>
+                                3. What brand?<br>
+                                Ans: Nike<br><br>
+
+                                Application is now ready to go inside store room(or database as they call it!) to get
+                                the required product.
+                                Customer will be happy to see all the red nike shoes popping up on the screen.
+                                Application is now a little more smarter :)</p>
+
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="email">
+            <div class="lw">
+                <div class="cw">
+                    <div class="flex gridlgrowsmcol">
+                        <p>LET US <span class="textblue">CONNECT</span> WITH EACH OTHER</p>
+                        <div class="emailinput flex">
+                            <input type="text" placeholder="ENTER THE TEXT..." class="text-white" />
+                            <a class="bgblue block">
+                                <img src="../img/email.svg" alt="email" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="social-buttons">
+  
+      <a href="https://www.linkedin.com/company/prola-tech" class="social-button linkedin">
+        <svg viewBox="0 -2 44 44" version="1.1" xmlns="http://www.w3.org/2000/svg"     xmlns:xlink="http://www.w3.org/1999/xlink">
+        <g id="Icons" stroke="none" stroke-width="1">
+            <g transform="translate(-702.000000, -265.000000)">
+                <path d="M746,305 L736.2754,305 L736.2754,290.9384 C736.2754,287.257796 734.754233,284.74515 731.409219,284.74515 C728.850659,284.74515 727.427799,286.440738 726.765522,288.074854 C726.517168,288.661395 726.555974,289.478453 726.555974,290.295511 L726.555974,305 L716.921919,305 C716.921919,305 717.046096,280.091247 716.921919,277.827047 L726.555974,277.827047 L726.555974,282.091631 C727.125118,280.226996 730.203669,277.565794 735.116416,277.565794 C741.21143,277.565794 746,281.474355 746,289.890824 L746,305 L746,305 Z M707.17921,274.428187 L707.117121,274.428187 C704.0127,274.428187 702,272.350964 702,269.717936 C702,267.033681 704.072201,265 707.238711,265 C710.402634,265 712.348071,267.028559 712.41016,269.710252 C712.41016,272.34328 710.402634,274.428187 707.17921,274.428187 L707.17921,274.428187 L707.17921,274.428187 Z M703.109831,277.827047 L711.685795,277.827047 L711.685795,305 L703.109831,305 L703.109831,277.827047 L703.109831,277.827047 Z" id="LinkedIn">
+    </path>
+            </g>
+        </g>
+    </svg>
+  </a>
+  <a href="https://www.facebook.com/people/Prola-Tech/100084624307595/" class="social-button facebook">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 310 310" xml:space="preserve"  >
+<g id="XMLID_834_">
+  <path id="XMLID_835_" d="M81.703,165.106h33.981V305c0,2.762,2.238,5,5,5h57.616c2.762,0,5-2.238,5-5V165.765h39.064
+    c2.54,0,4.677-1.906,4.967-4.429l5.933-51.502c0.163-1.417-0.286-2.836-1.234-3.899c-0.949-1.064-2.307-1.673-3.732-1.673h-44.996
+    V71.978c0-9.732,5.24-14.667,15.576-14.667c1.473,0,29.42,0,29.42,0c2.762,0,5-2.239,5-5V5.037c0-2.762-2.238-5-5-5h-40.545
+    C187.467,0.023,186.832,0,185.896,0c-7.035,0-31.488,1.381-50.804,19.151c-21.402,19.692-18.427,43.27-17.716,47.358v37.752H81.703
+    c-2.762,0-5,2.238-5,5v50.844C76.703,162.867,78.941,165.106,81.703,165.106z"></path>
+</g>
+</svg> 
+  </a>
+  <a href="https://www.instagram.com/prola_lms/" class="social-button instagram">
+    <svg width="800px" height="800px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Page-1" stroke="none" stroke-width="1">
+        <g id="Dribbble-Light-Preview" transform="translate(-340.000000, -7439.000000)">
+            <g id="icons" transform="translate(56.000000, 160.000000)">
+                <path d="M289.869652,7279.12273 C288.241769,7279.19618 286.830805,7279.5942 285.691486,7280.72871 C284.548187,7281.86918 284.155147,7283.28558 284.081514,7284.89653 C284.035742,7285.90201 283.768077,7293.49818 284.544207,7295.49028 C285.067597,7296.83422 286.098457,7297.86749 287.454694,7298.39256 C288.087538,7298.63872 288.809936,7298.80547 289.869652,7298.85411 C298.730467,7299.25511 302.015089,7299.03674 303.400182,7295.49028 C303.645956,7294.859 303.815113,7294.1374 303.86188,7293.08031 C304.26686,7284.19677 303.796207,7282.27117 302.251908,7280.72871 C301.027016,7279.50685 299.5862,7278.67508 289.869652,7279.12273 M289.951245,7297.06748 C288.981083,7297.0238 288.454707,7296.86201 288.103459,7296.72603 C287.219865,7296.3826 286.556174,7295.72155 286.214876,7294.84312 C285.623823,7293.32944 285.819846,7286.14023 285.872583,7284.97693 C285.924325,7283.83745 286.155174,7282.79624 286.959165,7281.99226 C287.954203,7280.99968 289.239792,7280.51332 297.993144,7280.90837 C299.135448,7280.95998 300.179243,7281.19026 300.985224,7281.99226 C301.980262,7282.98483 302.473801,7284.28014 302.071806,7292.99991 C302.028024,7293.96767 301.865833,7294.49274 301.729513,7294.84312 C300.829003,7297.15085 298.757333,7297.47145 289.951245,7297.06748 M298.089663,7283.68956 C298.089663,7284.34665 298.623998,7284.88065 299.283709,7284.88065 C299.943419,7284.88065 300.47875,7284.34665 300.47875,7283.68956 C300.47875,7283.03248 299.943419,7282.49847 299.283709,7282.49847 C298.623998,7282.49847 298.089663,7283.03248 298.089663,7283.68956 M288.862673,7288.98792 C288.862673,7291.80286 291.150266,7294.08479 293.972194,7294.08479 C296.794123,7294.08479 299.081716,7291.80286 299.081716,7288.98792 C299.081716,7286.17298 296.794123,7283.89205 293.972194,7283.89205 C291.150266,7283.89205 288.862673,7286.17298 288.862673,7288.98792 M290.655732,7288.98792 C290.655732,7287.16159 292.140329,7285.67967 293.972194,7285.67967 C295.80406,7285.67967 297.288657,7287.16159 297.288657,7288.98792 C297.288657,7290.81525 295.80406,7292.29716 293.972194,7292.29716 C292.140329,7292.29716 290.655732,7290.81525 290.655732,7288.98792" id="instagram-[#167]">
+
+</path>
+            </g>
+        </g>
+    </g>
+</svg>
+  </a>
+</div>
+        <div class="slab1">
+            <div class="lw">
+                <div class="cw">
+                    <p class="textwhite textcenter title relative">Prola Tech</p>
+                    <p class="textwhite textcenter address">
+                        <b>Toll-Free Number:</b>
+                        18008890734
+                        <br>
+                        <b>Address :</b> #7, 3rd floor, 12th Cross Road, 1st Phase, Ideal Homes Township, Near Global
+                        Village Tech Park, RR Nagar, Bengaluru, Karnataka 560098
+                    </p>
+                    <!-- <p class="textwhite textcenter number">+91 987 654 3210</p> -->
+                
+                </div>
+            </div>
+        </div>
+        <div class="slab2">
+            <div class="lw">
+                <div class="cw">
+                    <p class="textwhite textcenter">Quick Links</p>
+                    <div class="qklink flex gridlgrowsmcol">
+                        <a href="about.html" class="textwhite inlineblock active">About Us</a>
+                        <a href="http://prolaskool.com/" class="textwhite inlineblock" target="_blank">PRODUCTS</a>
+                        <a href="services.html" class="textwhite inlineblock">Services</a>
+                        <a href="portfolio.html" class="textwhite inlineblock">Portfolio</a>
+                        <a href="blog.html" class="textwhite inlineblock">Blog</a>
+                        <a href="contact.html" class="textwhite inlineblock">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slab3 textwhite textcenter">
+            <p>@ All Rights Reserved. 2021</p>
+        </div>
+    </footer>
+</body>
+
+<script src="https://code.jquery.com/jquery-2.2.4.min.js"
+    integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+<script src="../bundle/js/scripts.min.js"></script>
+
+</html>

@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>Prola Tech</title>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="stylesheet" href="../bundle/css/index.css" />
+	<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+	<link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#000000">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="theme-color" content="#ffffff">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="../bundle/css/styles.min.css" />
+	<link
+		href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900|Nunito:200,300,400,600,700,800,900|Indie+Flower&display=swap"
+		rel="stylesheet" />
+</head>
+
+<body class="plpBlogDetail">
+	<header>
+		<div class="lw">
+			<div class="cw flex row">
+				<div class="logo">
+					<a href="index.html" class="block">
+						<img src="../img/Final_Logo.svg" alt="prola logo" />
+					</a>
+				</div>
+				<div class="hidden menuitems">
+					<ul>
+                        <li> <a href="about.html" class="textblack inlineblock active" style="margin: bottom 50px;;">About</a></li>
+                        <li><a href="#" class="textblack inlineblock">Product</a>
+							<ul style="background-color: #4285f4; margin-left: 20px;" onmouseover="this.style.color='background-color'">
+								<li style="background-color:#4285f4; height: 0px;"><a href="https://prolaskool.com" target="_blank" class="textwhite" style="height:50px;padding-left: 14px;padding-right: 33px; width: 128px;background-color: #4285f4;padding-top: 17px; color:white ;">prolaskool</a>
+									<!-- <a href="https://prolaskool.com" 
+			  onMouseOver="this.style.color='#0F0'"
+			  onMouseOut="this.style.color='#00F'" >Text</a> -->
+								</li>
+							</ul>
+						</li>
+                        <li><a href="services.html" class="textblack inlineblock">services </a></li>
+                        <li><a href="portfolio.html" class="textblack inlineblock ">Portfolio</a></li>
+                        <li> <a href="blog.html" class="textblack inlineblock">Blog</a></li>
+                        <li><a href="contact.html" class="textblack inlineblock">Contact</a></li>
+                    </ul>
+				</div>
+			</div>
+			<div class="hamburger">
+				<div class="menuicon flex">
+					<span class="hu-icon barblue"></span>
+					<span class="hd-icon barblack"></span>
+				</div>
+			</div>
+		</div>
+
+		<div class="modal">
+			<div class="overlay lw">
+				<div class="modalcontainer cw">
+					<div class="modalheader">
+						<div class="logo">
+							<a href="index.html" class="inline-block">
+								<img src="../img/Final_Logo_white.svg" alt="prola logo" />
+							</a>
+						</div>
+					</div>
+					<div class="modalbody">
+						<div class="modelmenuitems">
+							<a href="about.html" class="textwhite block">ABOUT US</a>
+							<!-- <a href="http://prolaskool.com/" class="textwhite inlineblock" target="_blank">PRODUCTS</a> -->
+							<script>
+                                function switchVisible() {
+                                    if (document.getElementById('Div1')) {
+
+                                        if (document.getElementById('Div1').style.display == 'none') {
+                                            document.getElementById('Div1').style.display = 'block';
+                                            document.getElementById('innermenu').style.display = 'none';
+                                        }
+                                        else {
+                                            document.getElementById('Div1').style.display = 'none';
+                                            // document.getElementById('Div2').style.display = 'block';
+                                        }
+                                    }
+                                }
+
+                                function switvhVisible2() {
+                                    if (document.getElementById('innermenu')) {
+
+                                        if (document.getElementById('innermenu').style.display == 'none') {
+                                            document.getElementById('innermenu').style.display = 'block';
+                                            // document.getElementById('Div2').style.display = 'none';
+                                        }
+                                        else {
+                                            document.getElementById('innermenu').style.display = 'none';
+                                            // document.getElementById('Div2').style.display = 'block';
+                                        }
+                                    }
+                                }
+                            </script>
+                            <style>
+                                #Div1 {
+                                    display: none;
+                                }
+
+                                #innermenu {
+                                    display: none;
+                                }
+                            </style>
+
+
+                            <a id="Button1" type="button" class="textwhite block"
+                                style="background-color: transparent; font-size: 24px; padding-left: 0px ; border:none; font-family:nunito, sans-serif; "
+                                onclick="switchVisible();">PRODUCT <i style="font-size:24px;"
+                                    class="fa">&#xf107;</i></a>
+                                    
+									<a id="Div1" class="textwhite block addpadding" href="http://prolaskool.com/" onclick="switvhVisible2()">
+										PROLASKOOL
+										</a>
+                            <!-- <a id="innermenu" class="textwhite block addMargin" href="http://prolaskool.com/" target="_blank">PROLASKOOL</a> -->
+							<a href="services.html" class="textwhite block">SERVICES</a>
+							<a href="portfolio.html" class="textwhite block">PORTFOLIO</a>
+							<a href="blog.html" class="textwhite block">BLOG</a>
+							<a href="contact.html" class="textwhite block">CONTACT US</a>
+						</div>
+					</div>
+					<div class="modalfooter">
+						<div class="slab1">
+							<p class="address">
+								<b>Toll-Free Number:</b>
+								18008890734
+								<br>
+								#7, 3rd floor, 12th Cross Road, 1st Phase, Ideal Homes Township, Near Global Village
+								Tech Park, RR Nagar, Bengaluru, Karnataka 560098
+							</p>
+							<!-- <p class="number">+91 987 654 3210</p> -->
+							<div class="sociallink">
+								<!-- <a href=""><img src="" alt="" /></a> -->
+								<!-- <a href=""><img src="" alt="" /></a> -->
+								<!-- <a href=""><img src="" alt="" /></a> -->
+								<!-- <a href=""><img src="" alt="" /></a> -->
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</header>
+	<main>
+		<div class="lw p1">
+			<div class="cw">
+				<h1 class="textwhite textcenter">Optical Character Recognition</h1>
+			</div>
+		</div>
+		<div class="lw p2">
+			<div class="cw">
+				<div class="firstBox">
+					<div class="blogDetailName">
+						<p class="textblack bdHead lato">Recognizing Text to Labels on an Android Platform</h1>
+						<p class="textblack bdSecondaryDetail nunito">By Sourav Soni, Prolatech</p>
+					</div>
+
+				</div>
+				<div class="bdPara">
+					<p class="para1">OCR is not a new technology, it has been here for years.
+						But now it has become trending with the use of other technologies.
+						From a scanner app to the live language translation app,
+						OCR has become a way for the people and especially for developers to develop a different
+						use-case with the integration of it.
+						<br><br>
+						As MNCs and top companies of the world are investing their time and effort to make OCR more
+						effective, start-ups are also in the race.
+						With strong use-cases they have also come into the market to showcase their OCR capabilities.
+						<br><br>
+						My journey of OCR had started with the scanner app,
+						I saw from the very first time that Optical Character Recognition is so much capable that it can
+						detect multiple languages
+						and I decided to take a deep dive into the OCR world.
+					</p>
+					<div class="bdExplain">
+
+						<div class="block2">
+							<div class="blockLeft">
+
+								<p class="blockPara">
+									<b>Optical Character Recognition (OCR)</b>
+									detects text in an image and extracts the recognized words into a machine-readable
+									character stream.
+									Analyse images to detect embedded text, generate character streams and enable
+									searching.
+									Take photos of text instead of copying to save time and effort
+
+									<br><br>
+									I explored many OCR from different-2 MNCs and start-ups like Google, Microsoft,
+									Tesseract and many more.
+									I developed android app on each company’s OCR capability to check the feasibility
+									and accuracy.
+									I have tested these APIs in different lighting environment and I discovered that
+									many OCRs were failing when there is no proper
+									lighting and proper environment even sometimes they were giving different language
+									altogether while scanning English language.
+									But at the end I found one OCR that is capable to work on dim light and also able to
+									get all content from the image.
+									The name of that OCR is Microsoft vision API.
+
+
+
+								</p>
+							</div>
+							<div class="blockRight">
+								<img src="../img/OpticalCharacterRecognition.jpg"
+									alt="Optical Character Recognition (OCR) Description">
+							</div>
+						</div>
+
+						<div class="block3">
+
+							<p class="blockPara">Microsoft is providing an OCR API that is so called Microsoft computer
+								vision API that works accurately in terms of OCR.
+								The API is free for some extents, it is providing 5,000 transactions, 20 per minute for
+								30 days that
+								I think enough us to develop and test some use-case. Further we can move to the paid
+								version. Its paid version also so much cheap.
+
+							</p>
+						</div>
+						<div class="block3">
+							<div class="pheads">Optical Character Recognition (OCR)</div>
+							<p class="blockPara">OCR technology detects text content in an image and extracts the
+								identified text into a
+								machine-readable character stream. You can use the result for search and numerous other
+								purposes like medical records,
+								security, and banking. It automatically detects the language. OCR saves time and
+								provides convenience for users by
+								allowing them to take photos of text instead of transcribing the text.
+								<br><br>
+
+								OCR supports 25 languages. These languages are: Arabic, Chinese Simplified, Chinese
+								Traditional, Czech, Danish,
+								Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Korean,
+								Norwegian, Polish,
+								Portuguese, Romanian, Russian, Serbian (Cyrillic and Latin), Slovak, Spanish, Swedish,
+								and Turkish.
+								<br><br>
+
+								If needed, OCR corrects the rotation of the recognized text, in degrees,
+								around the horizontal image axis. OCR provides the frame coordinates of each word as
+								seen in below illustration.
+							</p>
+
+							<div class="blockPara">
+								<img src="../img/OCR_Principles.jpg"
+									alt="Optical Character Recognition (OCR) - Principles" width="70%">
+							</div>
+
+						</div>
+
+						<div class="block3">
+							<div class="pheads">
+								Requirements for OCR:</div><br><br>
+							<p class="blockPara">
+								• The size of the input image must be between 40 x 40 and 3200 x 3200 pixels<br><br>
+								• The image cannot be bigger than 10 megapixels<br><br>
+								Input image can be rotated by any multiple of 90 degrees plus a small angle of up to ’40
+								degrees.
+								<br>
+								<br>
+
+								<em>The accuracy of text recognition depends on the quality of the image. An inaccurate
+									reading may be caused by the following situations:</em><br><br>
+								• Blurry images<br><br>
+								• Handwritten or cursive text<br><br>
+								• Artistic font styles<br><br>
+								• Small text size<br><br>
+								• Complex backgrounds, shadows, or glare over text or perspective distortion<br><br>
+								• Over-sized or missing capital letters at the beginnings of words<br><br>
+								• Subscript, superscript, or strike-through text
+
+							<div class="pheads">
+								Limitations:</div>
+							<p class="blockPara">
+								<b>On photos where text is dominant, false positives may come from partially recognized
+									words.
+									On some photos, especially photos without any text, precision can vary a lot
+									depending on the type of image</b><br><br>
+							</p>
+							</p>
+
+						</div>
+
+						<div class="block3">
+							<div class="pheads">Following are the steps to integrate Microsoft OCR in android
+								app<br><br>
+
+								<p class="blockPara">1. Go to the following link to get a key for Microsoft computer
+									vision API.<br><br>
+
+									<a href="https://azure.microsoft.com/en-in/try/cognitive-services/?api=computer-vision"
+										target="_blank">Microsoft computer vision API</a><br><br>
+									Login with your credentials on GitHub/Microsoft/Facebook any one of them and get the
+									key.</b><br><br>
+									Save both API key and the endpoint to hit.<br><br>
+
+								</p>
+								<p class="blockPara">2. Go to the following link to download the SDK of computer vision
+									API for android.<br><br>
+
+									<a href="https://docs.microsoft.com/en-in/azure/cognitive-services/computer-vision/"
+										target="_blank">Microsoft computer vision API SDK</a><br><br>
+									Click on the android a GitHub page will be open.</b><br><br>
+									Download the code and open it on android studio.<br><br>
+
+								</p>
+
+								<p class="blockPara">3. Change the subscription key you get earlier in the
+									res/value/string.xml<br><br>
+
+								<div class="blockPara bgblack">
+									<code class="textwhite">
+										string name=”subscription_key”>YOUR API KEY
+									</code>
+								</div>
+
+								<br><br></p>
+								<p class="blockPara">4. This is very important step please focus on it.
+									<br><br>
+									End point that you get with api key you need to pass in the constructer
+									VisionServiceRestClient.
+
+									<br><br>
+
+
+								<div class="blockPara bgblack">
+									<code class="textwhite">
+                                    client = new VisionServiceRestClient(getString(R.string.subscription_key), "YOUR API END POINT";<br><br>
+									Example:<br><br>
+									https://westcentralus.api.cognitive.microsoft.com/vision/v1.0<br>
+									In your case it may be one of the following.<br>
+									https://westus.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://westus2.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://eastus.api.cognitive.microsoft.com/vision/v1.0<br>
+									https:// eastus2.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://southcentralus.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://westeurope.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://northeurope.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://southeastasia.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://eastasia.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://australiaeast.api.cognitive.microsoft.com/vision/v1.0<br>
+									https://brazilsouth.api.cognitive.microsoft.com/vision/v1.0<br>
+									
+                                </code>
+								</div>
+								</p>
+
+								<p class="blockPara">That’s it you are done you can use existing source code or can play
+									with the code and modify code as per your use-case.<br><br>
+
+									<em><b>Optical character recognition (OCR)</b> software provides the ability to
+										convert scanned documents and
+										images into editable and searchable documents in a variety of output
+										formats.</em><br>
+
+
+								</p>
+
+
+							</div>
+
+						</div>
+
+						<div class="block3">
+							<div class="pheads">Consider five different examples of how your business can begin using
+								optical character recognition to create efficiencies and cut overhead expenses:<br><br>
+
+								<p class="blockPara">1. Accounts payable invoice processing<br><br></p>
+
+								<div class="blockPara">
+									<img src="../img/invoice_OCR.jpg"
+										alt="Optical Character Recognition (OCR) Example - Invoice" width="10%">
+								</div>
+								<p class="blockPara">
+
+									It’s always hard to justify paying an employee for something that can be done just
+									as well automatically.
+									Manually entering data from electronic or paper invoices into accounts payable
+									records is one of those
+									repetitive tasks that’s ripe for an efficiency improvement. If you are only creating
+									payable records for one or two
+									invoices a day, it’s probably not taking too much time. But if you are closer to
+									double digits in terms of invoice processing,
+									which amount of data entry is creating a significant overhead labor expense that’s
+									unnecessarily cutting into your profitability.
+									<br><br>
+									OCR can help streamlines the processing of invoices for payables record creation.
+									A successful OCR-enabled invoice processing system requires a couple key conditions.
+									First, there needs to be a significant volume of invoices from repeated vendors or
+									suppliers,
+									as the invoice processing software needs to be configured to interpret specific
+									invoice formats.
+									Second, if your accounts payable module doesn’t natively support OCR document
+									management, you’ll
+									need to use your AP system’s API to import data from the OCR application.
+									<br><br>
+									If these conditions apply, and OCR makes sense for your business,
+									you likely have an opportunity to realize significant labor-based cost savings
+									through a more automated and efficient accounts payable process.
+								</p>
+
+
+								<p class="blockPara">2. Expense reporting and auditing<br><br></p>
+
+								<div class="blockPara">
+									<img src="../img/expense_OCR.jpg"
+										alt="Optical Character Recognition (OCR) Example Expense reporting" width="10%">
+								</div>
+								<p class="blockPara">
+
+									The people who study this sort of thing (the financial advisory firm,
+									<a href="http://www.srr.com/article/impact-expense-reimbursement-fraud#sthash.NniN5hA7.dpuf"
+										target="_blank">Stout Risius Ross</a>, in this case)
+									say that fraudulent expense reimbursement costs business over $1B annually. Yikes.
+									<br><br>
+									A <a href="http://www.cnn.com/2011/12/05/travel/expense-account-business-travel/"
+										target="_blank">CNN article</a> cataloged a number of the expense reporting
+									fraud schemes that employees can use:
+									<br><br>
+									…Getting the cab drivers to give them blank receipts,
+									asking for double receipts at hotels and restaurants, masking one transaction as
+									another,
+									using cash to buy something and getting a blank receipt and putting in for more than
+									the transaction it was.
+									There are an endless number of possibilities here.
+									<br><br>
+									An OCR based expense management reporting system can help defeat this type of
+									expense management
+									fraud in a couple of key ways. First, mobile-device based OCR client software can
+									allow for policies that
+									require real-time capture of receipts and other expense documentation.
+									Adding this layer of transparency can dissuade potential fraud attempts.
+									Second, auditing expense reports is a critical step in detecting and preventing
+									fraud.
+									OCR increases the ease and depth with which audits can be conducted, allowing
+									auditors to easily
+									search expense documents for particular transaction details.
+								</p>
+
+
+								<p class="blockPara">3. Business card recognition<br><br></p>
+
+								<div class="blockPara">
+									<img src="../img/business_card_OCR.jpg"
+										alt="Optical Character Recognition (OCR) - Example Business Card" width="10%">
+								</div>
+								<p class="blockPara">
+
+									Anyone who has ever attended a conference or trade show knows the pain of entering
+									all those new contacts into a CRM or contact management system.
+									<br><br>
+									A capable OCR business card recognition app can eliminate this pain point, while
+									helping to make you the first to follow up with all those new contacts.
+									<br><br>
+									Optical character recognition software often struggles with assigning semantic
+									meaning to data —
+									especially when the data originates in previously unseen 3rd party documents.
+									This challenge is much easier to overcome in the case of business cards, though.
+									The reason is that the possible range of semantic meanings from business cards is so
+									much more limited than other types of business documentation.
+									<br><br>
+									Because of the easy time saving provided by OCR business card recognition,
+									apps that support it are becoming increasingly common. LinkedIn CardMunch and
+									Evernote Hello are two of the more popular choices.
+
+								</p>
+
+
+								<p class="blockPara">4. Preserving meeting notes<br><br></p>
+
+								<div class="blockPara">
+									<img src="../img/meeting_notes.jpg"
+										alt="Optical Character Recognition (OCR) Example Meeting notes" width="10%">
+								</div>
+								<p class="blockPara">
+
+									You know you’re studiously taking notes on their unique requirements,
+									but for all your client knows, you’re text messaging co-workers an invitation to
+									meet later for happy hour.
+									Using a stylus to hand write notes or simply relying on good old pen and paper
+									solves that problem —
+									but you lose the search-ability of your notes. OCR apps for handwriting provide a
+									solution.
+									<br><br>
+
+									Recognizing characters in handwritten notes is considerably more complex than
+									standard printed text.
+									In fact, it’s even garnered its own term: intelligent character recognition (ICR).
+									ICR software providers still tend to talk about the accuracy of their technology in
+									more glowing terms than customers do,
+									but the end users are starting to come around.
+									A recent reddit thread discussing handwriting capable OCR tools included detailed
+									descriptions of a variety of technical
+									solutions with reports of varying levels of accuracy. One popular app was described
+									as handling “handwritten text
+									very nicely for me, even when the handwriting is pretty bad.”
+
+									<br><br>
+									The reality is that working with ICR solutions will require some manual review of
+									notes if 100%
+									accuracy is your goal. But for many note-taking tasks 100% accuracy isn’t a
+									necessity.
+									At minimum a handwriting ICR can provide the benefit of allowing search functions to
+									find the note your are looking for,
+									while allowing you to access the original document to get the full details you need.
+
+								</p>
+
+
+								<p class="blockPara">5. Importing application and form submissions<br><br></p>
+
+								<div class="blockPara">
+									<img src="../img/form_OCR.jpg"
+										alt="Optical Character Recognition (OCR) Example Form" width="10%">
+								</div>
+								<p class="blockPara">
+
+									These days a lot of customer generated data is collected online and in the form of
+									the other
+									natively searchable documents. But there’s still quite a bit of data that’s
+									collected that isn’t immediately searchable.
+									<br><br>
+
+									If you are collecting information from customers in a highly structured format and
+									have a large number
+									of transactions associated with the data collection document, you likely can benefit
+									from OCR. Some common examples include:
+
+									<br><br>
+									• Service sign-up forms,<br><br>
+									• Loyalty program enrollments,<br><br>
+									• Waivers,<br><br>
+									• Rental agreements, and<br><br>
+									• Applications.<br><br>
+
+									Manually re-entering data is time-consuming administrative work that isn’t really
+									generating any direct
+									value to your business. Data re-entry also provides an opportunity to introduce data
+									errors and slow business process cycle times.
+									<br><br>
+									Replacing your manual processes can create an easy source of savings and free up
+									employees for more productive work. It’s not necessarily easy though.
+									Generally, you’ll need to integrate the OCR program with the relevant business
+									software system that supports the application.
+									In many cases that will require working with your business software support provider
+									to create the custom integration.
+									You’ll need to weigh the investment versus the likely returns, but if the activity
+									is repetitive enough you may find yourself able to generate significant savings.
+									<br><br>
+
+									<b><em>I have created one app with Microsoft Computer vision API below are the UI
+											screens.</em></b>
+								</p>
+								<div class="blockPara">
+									<img src="../img/OCR_app1.jpg"
+										alt="Optical Character Recognition (OCR) Applications 1" width="50%">
+								</div>
+								<div class="blockPara">
+									<img src="../img/Ocr_app2.jpg"
+										alt="Optical Character Recognition (OCR) Applications 1" width="50%">
+								</div>
+
+								<p class="blockPara">
+									<b><em>This app we can used as a WiFi-Password Scanner because we can’t remember
+											password or it will be irritating sometimes to put long length password.
+											You can also used it as business card reader or any other purpose that I
+											already mention earlier.<br><br>
+											Source code of this app is available on my GitHub page,below is the link,go
+											and check and enjoy the OCR
+											if key is still alive if not change it accordingly with the earlier
+											instructions.</em></b>
+									<br><br>
+									<a href="https://github.com/souravsoni1993/BestOCR" target="_blank">BestOCR Code on
+										GitHub</a>
+									<br><br>
+									OCR is here to stay. I hope this was helpful in getting one started with the concept
+									of OCR.
+									Let me know if there is any query or suggestion. I am a comment away.
+									<br><br>
+									<b>Happy Coding.</b>
+								</p>
+
+							</div>
+
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+	<footer>
+		<div class="email">
+			<div class="lw">
+				<div class="cw">
+					<div class="flex gridlgrowsmcol">
+						<p>LET US <span class="textblue">CONNECT</span> WITH EACH OTHER</p>
+						<div class="emailinput flex">
+							<input type="text" placeholder="ENTER THE TEXT..." class="text-white" />
+							<a class="bgblue block">
+								<img src="../img/email.svg" alt="email" />
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+<div class="social-buttons">
+  
+      <a href="https://www.linkedin.com/company/prola-tech" class="social-button linkedin">
+        <svg viewBox="0 -2 44 44" version="1.1" xmlns="http://www.w3.org/2000/svg"     xmlns:xlink="http://www.w3.org/1999/xlink">
+        <g id="Icons" stroke="none" stroke-width="1">
+            <g transform="translate(-702.000000, -265.000000)">
+                <path d="M746,305 L736.2754,305 L736.2754,290.9384 C736.2754,287.257796 734.754233,284.74515 731.409219,284.74515 C728.850659,284.74515 727.427799,286.440738 726.765522,288.074854 C726.517168,288.661395 726.555974,289.478453 726.555974,290.295511 L726.555974,305 L716.921919,305 C716.921919,305 717.046096,280.091247 716.921919,277.827047 L726.555974,277.827047 L726.555974,282.091631 C727.125118,280.226996 730.203669,277.565794 735.116416,277.565794 C741.21143,277.565794 746,281.474355 746,289.890824 L746,305 L746,305 Z M707.17921,274.428187 L707.117121,274.428187 C704.0127,274.428187 702,272.350964 702,269.717936 C702,267.033681 704.072201,265 707.238711,265 C710.402634,265 712.348071,267.028559 712.41016,269.710252 C712.41016,272.34328 710.402634,274.428187 707.17921,274.428187 L707.17921,274.428187 L707.17921,274.428187 Z M703.109831,277.827047 L711.685795,277.827047 L711.685795,305 L703.109831,305 L703.109831,277.827047 L703.109831,277.827047 Z" id="LinkedIn">
+    </path>
+            </g>
+        </g>
+    </svg>
+  </a>
+  <a href="https://www.facebook.com/people/Prola-Tech/100084624307595/" class="social-button facebook">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 310 310" xml:space="preserve"  >
+<g id="XMLID_834_">
+  <path id="XMLID_835_" d="M81.703,165.106h33.981V305c0,2.762,2.238,5,5,5h57.616c2.762,0,5-2.238,5-5V165.765h39.064
+    c2.54,0,4.677-1.906,4.967-4.429l5.933-51.502c0.163-1.417-0.286-2.836-1.234-3.899c-0.949-1.064-2.307-1.673-3.732-1.673h-44.996
+    V71.978c0-9.732,5.24-14.667,15.576-14.667c1.473,0,29.42,0,29.42,0c2.762,0,5-2.239,5-5V5.037c0-2.762-2.238-5-5-5h-40.545
+    C187.467,0.023,186.832,0,185.896,0c-7.035,0-31.488,1.381-50.804,19.151c-21.402,19.692-18.427,43.27-17.716,47.358v37.752H81.703
+    c-2.762,0-5,2.238-5,5v50.844C76.703,162.867,78.941,165.106,81.703,165.106z"></path>
+</g>
+</svg> 
+  </a>
+  <a href="https://www.instagram.com/prola_lms/" class="social-button instagram">
+    <svg width="800px" height="800px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Page-1" stroke="none" stroke-width="1">
+        <g id="Dribbble-Light-Preview" transform="translate(-340.000000, -7439.000000)">
+            <g id="icons" transform="translate(56.000000, 160.000000)">
+                <path d="M289.869652,7279.12273 C288.241769,7279.19618 286.830805,7279.5942 285.691486,7280.72871 C284.548187,7281.86918 284.155147,7283.28558 284.081514,7284.89653 C284.035742,7285.90201 283.768077,7293.49818 284.544207,7295.49028 C285.067597,7296.83422 286.098457,7297.86749 287.454694,7298.39256 C288.087538,7298.63872 288.809936,7298.80547 289.869652,7298.85411 C298.730467,7299.25511 302.015089,7299.03674 303.400182,7295.49028 C303.645956,7294.859 303.815113,7294.1374 303.86188,7293.08031 C304.26686,7284.19677 303.796207,7282.27117 302.251908,7280.72871 C301.027016,7279.50685 299.5862,7278.67508 289.869652,7279.12273 M289.951245,7297.06748 C288.981083,7297.0238 288.454707,7296.86201 288.103459,7296.72603 C287.219865,7296.3826 286.556174,7295.72155 286.214876,7294.84312 C285.623823,7293.32944 285.819846,7286.14023 285.872583,7284.97693 C285.924325,7283.83745 286.155174,7282.79624 286.959165,7281.99226 C287.954203,7280.99968 289.239792,7280.51332 297.993144,7280.90837 C299.135448,7280.95998 300.179243,7281.19026 300.985224,7281.99226 C301.980262,7282.98483 302.473801,7284.28014 302.071806,7292.99991 C302.028024,7293.96767 301.865833,7294.49274 301.729513,7294.84312 C300.829003,7297.15085 298.757333,7297.47145 289.951245,7297.06748 M298.089663,7283.68956 C298.089663,7284.34665 298.623998,7284.88065 299.283709,7284.88065 C299.943419,7284.88065 300.47875,7284.34665 300.47875,7283.68956 C300.47875,7283.03248 299.943419,7282.49847 299.283709,7282.49847 C298.623998,7282.49847 298.089663,7283.03248 298.089663,7283.68956 M288.862673,7288.98792 C288.862673,7291.80286 291.150266,7294.08479 293.972194,7294.08479 C296.794123,7294.08479 299.081716,7291.80286 299.081716,7288.98792 C299.081716,7286.17298 296.794123,7283.89205 293.972194,7283.89205 C291.150266,7283.89205 288.862673,7286.17298 288.862673,7288.98792 M290.655732,7288.98792 C290.655732,7287.16159 292.140329,7285.67967 293.972194,7285.67967 C295.80406,7285.67967 297.288657,7287.16159 297.288657,7288.98792 C297.288657,7290.81525 295.80406,7292.29716 293.972194,7292.29716 C292.140329,7292.29716 290.655732,7290.81525 290.655732,7288.98792" id="instagram-[#167]">
+
+</path>
+            </g>
+        </g>
+    </g>
+</svg>
+  </a>
+</div>
+		<div class="slab1">
+			<div class="lw">
+				<div class="cw">
+					<p class="textwhite textcenter title relative">Prola Tech</p>
+					<p class="textwhite textcenter address">
+						<b>Toll-Free Number:</b>18008890734<br>
+						<b>Address :</b> #7, 3rd floor, 12th Cross Road, 1st Phase, Ideal Homes Township, Near Global
+						Village Tech Park, RR Nagar, Bengaluru, Karnataka 560098
+					</p>
+					<!-- <p class="textwhite textcenter number">+91 987 654 3210</p> -->
+				
+				</div>
+			</div>
+		</div>
+		<div class="slab2">
+			<div class="lw">
+				<div class="cw">
+					<p class="textwhite textcenter">Quick Links</p>
+					<div class="qklink flex gridlgrowsmcol">
+						<a href="about.html" class="textwhite inlineblock active">About Us</a>
+						<a href="http://prolaskool.com/" class="textwhite inlineblock" target="_blank">PRODUCTS</a>
+						<a href="services.html" class="textwhite inlineblock">Services</a>
+						<a href="portfolio.html" class="textwhite inlineblock">Portfolio</a>
+						<a href="blog.html" class="textwhite inlineblock">Blog</a>
+						<a href="contact.html" class="textwhite inlineblock">Contact Us</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="slab3 textwhite textcenter">
+			<p>@ All Rights Reserved. 2021</p>
+		</div>
+	</footer>
+</body>
+
+<script src="https://code.jquery.com/jquery-2.2.4.min.js"
+	integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+<script src="../bundle/js/scripts.min.js"></script>
+
+</html>

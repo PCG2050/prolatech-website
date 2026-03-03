@@ -1,0 +1,17 @@
+
+Welcome to Azure Static Web Apps CLI (2.0.7)
+
+Deploying front-end files from folder:
+  E:\Sujan.Projects\Backup\deploy
+
+Consider providing api-language and version using --api-language and --api-version flags,
+    otherwise default values apiLanguage: node and apiVersion: 16 will apply
+
+Deploying to environment: production
+
+
+Found configuration file:
+  E:\Sujan.Projects\Backup\deploy\staticwebapp.config.json
+
+Deploying project to Azure Static Web Apps...
+- Preparing deployment. Please wait...

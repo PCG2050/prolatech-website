@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Prola Tech</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#000000">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="../bundle/css/index.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../bundle/css/styles.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900|Nunito:200,300,400,600,700,800,900|Indie+Flower&display=swap"
+        rel="stylesheet" />
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iceberg&family=Merienda:wght@300..900&family=Neucha&display=swap" rel="stylesheet">
+</head>
+<style>
+    .teamMembersButton {
+        margin-top: 24px;
+        /* margin-left: 2%; */
+        /* padding: 0 15px; */
+        line-height: 36px;
+        float: left;
+        color: #000;
+        /* font-weight: 600; */
+        cursor: pointer;
+        font-family: Nunito, sans-serif;
+    }
+
+    /* .teamMembersButton:hover{
+        font-weight: 700;
+    } */
+
+    /* .row41,
+    .row42,
+    .row43,
+    .row44,
+    .row45 {
+        display: none;
+        clear: all;
+        width: 100%;
+    } */
+
+
+
+
+    .people {
+        padding: 2%;
+        background-color: lightgray;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+        font-family: Nunito, sans-serif;
+
+    }
+
+    .images {
+        background-color: lightblue;
+        font-family: Nunito, sans-serif;
+    }
+
+    .buttons {
+        padding-left: 2%;
+        padding-right: 2%;
+        display: flex;
+        flex-direction: row;
+        margin-left: auto;
+        margin-right: auto;
+        justify-content: space-around;
+        font-family: Nunito, sans-serif;
+    }
+
+    .description {
+        margin-left: 50px;
+    }
+
+    @media (max-width:900px) {
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+        }
+
+        .teamMembersButton {
+
+            /* margin-top: 24px; */
+            margin: 0 auto;
+            color: #000;
+            /* font-weight: 600; */
+            cursor: pointer;
+            font-family: Nunito, sans-serif;
+        }
+
+        .image {
+            width: 50%;
+            height: 50%;
+        }
+    }
+</style>
+
+<body class="about">
+    <header>
+        <div class="lw">
+            <div class="cw flex row">
+                <div class="logo">
+                    <a href="index.html" class="block">
+                        <img src="../img/Final_Logo.svg" alt="prola logo">
+                    </a>
+                </div>
+                <div class="hidden menuitems">
+                    <ul>
+                        <li> <a href="about.html" class="textblack inlineblock active"
+                               >About</a></li>
+                                <li><a href="#" class="textblack">Product</a>
+                                    <ul style="background-color: #4285f4;">
+                                        <li style="height: 40px;padding-top: 10px;">
+                                            <a href="https://prolalms.com" class="textwhite" style="margin-top: -30px;">Prola LMS</a>
+                                        </li>
+                                        <!-- <hr>
+                                        <li style="height: 40px;">
+                                            <a href="https://prolaskool.com" class="textwhite " style="margin-top: -25px;">ProlaSkool</a>
+                                        </li> -->
+
+                                    </ul>
+                                </li>
+                        <li><a href="services.html" class="textblack inlineblock">services </a></li>
+                        <li><a href="portfolio.html" class="textblack inlineblock ">Portfolio</a></li>
+                        <li> <a href="blog.html" class="textblack inlineblock">Blog</a></li>
+                        <li><a href="contact.html" class="textblack inlineblock">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hamburger">
+                <div class="menuicon flex">
+                    <span class="hu-icon barblue"></span>
+                    <span class="hd-icon barblack"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal">
+            <div class="overlay lw">
+                <div class="modalcontainer cw">
+                    <div class="modalheader">
+                        <div class="logo">
+                            <a href="index.html" class="inline-block">
+                                <img src="../img/Final_Logo_white.svg" alt="prola logo">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="modalbody">
+                        <div class="modelmenuitems">
+                            <a href="about.html" class="textwhite block">ABOUT US</a>
+                            <!-- <a href="http://prolaskool.com/" class="textwhite inlineblock" target="_blank">PRODUCTS</a> -->
+                            <script>
+                                function switchVisible() {
+                                    if (document.getElementById('Div1')) {
+
+                                        if (document.getElementById('Div1').style.display == 'none') {
+                                            document.getElementById('Div1').style.display = 'block';
+                                            document.getElementById('Div2').style.display = 'block';
+                                            document.getElementById('innermenu').style.display = 'none';
+                                        }
+                                        else {
+                                            document.getElementById('Div1').style.display = 'none';
+                                            document.getElementById('Div2').style.display ='none';
+                                            // document.getElementById('innermenu').style.display = 'block';
+                                        }
+                                    }
+                                } 
+
+
+                                function switvhVisible2() {
+                                    if (document.getElementById('innermenu')) {
+
+                                        if (document.getElementById('innermenu').style.display == 'none') {
+                                            document.getElementById('innermenu').style.display = 'block';
+                                            // document.getElementById('Div2').style.display = 'none';
+                                        }
+                                        else {
+                                        document.getElementById('innermenu').style.display = 'none';
+                                            // document.getElementById('Div2').style.display = 'block';
+                                        }
+                                    }
+                                }
+                            </script>
+                            <style>
+                                #Div1 {
+                                    display: none;
+                                }
+                                #Div2{
+                                    display: none;
+                                }
+
+                                #innermenu {
+                                    display: none;
+                                }
+                            </style>
+
+
+                            <a id="Button1" type="button" class="textwhite block"
+                                style="background-color: transparent; font-size: 24px; padding-left: 0px ; border:none; font-family:nunito, sans-serif; "
+                                onclick="switchVisible();">PRODUCT <i style="font-size:24px;"
+                                    class="fa">&#xf107;</i></a>
+
+                                    <a id="Div1" class="textwhite block addpadding" href="https://prolalms.com/" onclick="switvhVisible2()">
+                                        PROLA LMS
+                                        </a>
+                                        <!-- <a id="Div2" class="textwhite block addpadding" href="http://prolaskool.com/" onclick="switvhVisible2()">
+                                            PROLASKOOL
+                                            </a> -->
+                            <!-- <a id="innermenu" class="textwhite block addMargin" href="http://prolaskool.com/"
+                                target="_blank">PROLASKOOL</a> -->
+                            <a href="services.html" class="textwhite block">SERVICES</a>
+                            <a href="portfolio.html" class="textwhite block">PORTFOLIO</a>
+                            <a href="blog.html" class="textwhite block">BLOG</a>
+                            <a href="contact.html" class="textwhite block">CONTACT US</a>
+                        </div>
+                    </div>
+                    <div class="modalfooter">
+                        <div class="slab1">
+                            <p class="address">
+                                <b>Toll-Free Number:</b>
+                                18008890734
+                                <br>
+                                #7, 3rd floor, 12th Cross Road, 1st Phase, Ideal Homes Township, Near Global Village
+                                Tech Park, RR Nagar, Bengaluru, Karnataka 560098
+                            </p>
+                            <!-- <p class="number">+91 987 654 3210</p> -->
+                            <div class="sociallink">
+                                <!-- <a href=""><img src="" alt=""></a> -->
+                                <!-- <a href=""><img src="" alt=""></a> -->
+                                <!-- <a href=""><img src="" alt=""></a> -->
+                                <!-- <a href=""><img src="" alt=""></a> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+
+        <!-- <div class="TeamImg">
+            <img src="../img/5C4A0126.jpg" alt="About us Banner Image" class="lgshowsmhide" width="200px">
+        </div> -->
+
+        <div style=`width="70%" ,min-height="90%" margin-Left="auto" , margin-Right="auto" `>
+            <img id="myTeam" width="70%" src="../img/5C4A0126.jpg" alt="Our team"  />
+        </div>
+        <!-- <div class="fw p1">
+            <div class="cw">
+                <div class="flex gridlgrowsmcol">
+                    <div class="textwpr flex-1 relative">
+                     <div>
+                            <h1 class="lato relative">PROLA TECH</h1>
+                            <p class="textblue lato">SIMPLICITY WITH PRUDENCE</p>
+                        </div> 
+                    </div>
+                    <div class="image">
+                        <img src="../img/5C4A0126.jpg" alt="About us Banner Image" class="lgshowsmhide" width="200px">
+                        <img src="../img/5C4A0126.jpg" alt="About us" class="lghidesmshow">
+                    </div>
+                </div>
+            </div>
+        </div> -->
+        <div class="lw p2 bggrey">
+            <div class="cw" style="overflow-x: hidden;">
+                <div class="title relative iceberg" data-aos="fade-right">ABOUT US</div>
+                <div class=" flex gridlgrowsmcol" style="overflow-x: hidden;">
+                    <p>
+                        <b class="merienda">Prola Tech is an IT services and product-based company offering a broad
+                            spectrum of services, including:
+                            <br><br>
+                            ● Mobile Application Development<br>
+                            ● Web Application Development<br>
+                            ● Internet of Things (IoT)<br>
+                            ● Web Services and<br>
+                            ● Cloud-based Services <br>
+                            Prola Tech provides end-to-end services from planning, developing, implementing, and
+                            managing. It helps businesses perform in an efficient, faster, and profitable manner.
+                        </b>
+                         <br> <br>
+                        We also develop products utilizing cutting-edge technologies across various sectors, including education and corporate environments. Currently, we offer 'Prola-LMS,' a digital learning system available as both a mobile and web application, designed for institutions and corporate training courses.
+                        <br>
+                        We are fueled with a directional goal, vision, and passion for achieving the
+                        best in our area of expertise. <br>
+                        Prola Tech is the brainchild of a group of like-minded technology specialists owing more than
+                        two decades of IT experience and expertise. We collaborate with a network of engineers,
+                        technical consultants, and subject matter experts to deliver services on par with CMMI
+                        standards.
+                        <br>
+                        <br>
+                        Our end-to-end solutions are hassle-free, cost-effective, and time-saving, making
+                        them a best-in-class option for business owners. All this is possible only because we are backed
+                        by principal leaders in the IT sector, providing us with intellectual guidance and advice and
+                        propelling us to be the best in the industry.
+                        <br>
+                        We are transparent in all our approaches and communication. So what are you waiting for? Call us
+                        or write to us, and we assure you of our committed services.
+                    </p>
+                    <div class="flex-1"><img class="flex-1" src="../img/abtquote1.png" alt="Quote that matters to us" data-aos="fade-left" style="overflow-x: hidden !important;">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="fw p3">
+            <div class="cw">
+                <div class="flex gridlgrowsmcol" style="overflow-x: hidden;">
+                    <div class="image" data-aos="fade-right">
+                        <img class="lgshowsmhide" src="../img/vision.png" alt=" Our Vision">
+                        <img class="lghidesmshow" src="../img/vision_mobile.png" alt="Our Vision (Mobile View)">
+                    </div>
+                    <div class="content flex-1" style="overflow-x: hidden;">
+                        <p class="title iceberg">Our Vision Statement </p>
+                        <p class="caption" data-aos="fade-left" style="overflow-x: hidden !important;">
+                            To provide a seamless and holistic technology solution to all businesses worldwide. With
+                            that in mind, we have ventured into this business and aim to create an exclusive space for
+                            ourselves in the market. We wish to work with absolute dedication and be our clients' most
+                            trusted organization and partner.
+                        </p>
+                    </div>
+                    <div class="image lghidesmshow">
+                        <img class="" src="../img/vision2_mobile.png" alt="Our vision depicting image" data-aos="zoom-in">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div class="fw p3">
+            <div class="cw">
+            <button>Founders</button>
+            <button>Co-Founders</button>
+            <button>Technical Team</button>
+            <button>Marketing Team</button>
+            </div>
+        </div> -->
+        <!-- <div class="fw p4 blackquote bgblack">
+            <div class="cw">
+                <p class="textwhite textcenter fst indie">“If a solution isn’t <span class="textblue"> enduring</span>, it’s not really a <span class="textblue"> solution</span>. In <span class="textblue"> process automation</span>, we need enduring systems and solutions that become standard in their <span class="textblue"> own right</span>.” <span class="author"><br><i>– Maggie Walker</i></span></p><br><br><Br><br><br><Br><br>
+                <p class="textwhite textcenter lst lato"> Walker We believe and strive to achieve the best in our services. We focus on enduring solutions and enduring relationships.</p>
+            </div>
+        </div> -->
+        <!-- <div class="lw p5">
+            <div class="cw">
+                <div class="flex gridlgrowsmcol">
+                    <div class="image flex-1">
+                        <img src="../img/foundries.jpg" alt="about us thumbnail">
+                    </div>
+                    <div class="caption  flex-1">
+                        <p class="subtitle relative">SHYAM SUNDAR K</p>
+                        <p class="textblue">Founder Director</p>
+                        <p class="content">There’s a time in everyone’s lives when we pause and contemplate on the journey, rethink and reinvent. And he decided to begin a new journey with Prola Tech.<br><br> He comes with more than 20 years of experience in the IT
+                            sector with expertize is a plethora of domains, industries and technologies. A go-getter by nature, he derives strength from his vast industry experience and aims to achieve bigger milestones with this venture.</p>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+        <!-- <div class="fw p6 bgblue">
+            <div class="cw">
+                <div class="flex gridlgrowsmcol c1">
+                    <div class="caption">
+                        <p class="textwhite title relative wtbrd">SERVICES</p>
+                        <p class="textwhite subtitle">A TRUSTED PARTNER FOR ALL YOUR IT REQUIREMENTS</p>
+                        <p class="textwhite content">Offer you expert solutions and enable your organization to optimize your business processes. We provide end-to-end services starting from design, development, implementation, maintenance, and regular upgrades.</p>
+                    </div>
+                    <div class="servicethumb flex">
+                        <div class="thumb relative">
+                            <a href="services.html" class="block">
+                                <div class="overlay flex">
+                                    <h2 class="textwhite">Mobile <br> Application</h2>
+                                    <span class="btn2 textwhite" href="services.html">MORE <span><img src="../img/arrow_white.svg" alt="About our services - Mobile Application Development"></span></span>
+                                </div><img src="../img/srv1.png" alt="Mobile Application">
+                            </a>
+                        </div>
+                        <div class="thumb relative">
+                            <a href="services.html" class="block">
+                                <div class="overlay flex">
+                                    <h2 class="textwhite">Web <br> Application</h2>
+                                    <span class="btn2 textwhite" href="services.html">MORE <span><img src="../img/arrow_white.svg" alt="About our services - Web Application Development"></span></span>
+                                </div><img src="../img/srv2.png" alt="Web Application">
+                            </a>
+                        </div>
+                        <div class="thumb relative">
+                            <a href="services.html" class="block">
+                                <div class="overlay flex">
+                                    <h2 class="textwhite">IoT <br> Applicaiton</h2>
+                                    <span class="btn2 textwhite" href="services.html">MORE <span><img src="../img/arrow_white.svg" alt="About our services - IoT Application Development"></span></span>
+                                </div><img src="../img/srv3.png" alt="IoT Application">
+                            </a>
+                        </div>
+                        <div class="thumb relative">
+                            <a href="services.html" class="block">
+                                <div class="overlay flex">
+                                    <h2 class="textwhite">Domains</h2>
+                                    <span class="btn2 textwhite" href="services.html">MORE <span><img src="../img/arrow_white.svg" alt="About our services - Domain Related"></span></span>
+                                </div><img src="../img/srv4.png" alt="Domain related services">
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div> -->
+
+        <div style="padding:0 8%;">
+
+            <h1 style="text-align:center" data-aos="zoom-in"><span class="iceberg">Our Team Our Pride - Meet Them</span></h1>
+            <p style="text-align:center; color: gray;">Developing an organization that runs successfully requires a
+                long-term vision, a powerhouse of
+                <br>information, and a full-time guiding force. That's what our founders are all about - Meet our
+                founders!
+            </p>
+
+            <div class="buttons">
+                <p id="founderBtnId" class="teamMembersButton " style="font-weight: 700;"  onclick="founderShow()">
+                    FOUNDERS</p>
+                <div id="coFounderBtnId" class="teamMembersButton" onclick="coFounderShow()">CO-FOUNDERS</div>
+                <!-- <div id="markettingBtnId" class="teamMembersButton" onclick="markettersShow()" >COMPANY ADVISORS</div> -->
+                <div id="technicalBtnId" class="teamMembersButton" onclick="techShow()">TECHNICAL TEAM</div>
+                <div id="designersBtnId" class="teamMembersButton" onclick="designersShow()" >MARKETING TEAM</div> 
+                <div id="markettingBtnId" class="teamMembersButton" onclick="markettersShow()">COMPANY ADVISORS</div>
+            </div>
+            <div  id="founderRows" style="display: block; " data-aos="zoom-in">
+                <div id="team">
+                    <div id="profile">
+                        <img id="imageresize" src="../img/founder.png"/>
+                    </div>
+            
+                    <div id="data">
+                        <h2>Shyam Sundar</h2>
+                        <h4>Founder Director </h4><br>
+                        <p style="text-align:justify" class="merienda">There's a time in everyone's lives when we pause and contemplate on the journey, rethink and reinvent. And he decided to begin a new journey with Prola Tech. He comes with more than 20 years of experience in the IT sector with expertize is a plethora of domains, industries and technologies. A go-getter by nature, he derives strength from his vast industry experience and aims to achieve bigger milestones with this venture.</p>
+                    </div>
+                </div>
+            </div>
+            <div  id="coFounderRows" style="display: none; ">
+                <div id="team">
+                    <div id="profile">
+                        <img id="imageresize" src="../img/Shubha.png"/>
+                    </div>
+            
+                    <div id="data">
+                        <h2>Mrs Shubha PM</h2>
+                        <h4>Bsc, MSc. Entrepreneur, Environmentalist and Active Citizen</h4><br>
+                        <p id="cardText" style="text-align:justify" class="merienda">Born and educated in mysore, she is an out of box thinker.
+                            She is passionate about education and civic awareness for children and volunteers with many organisations who work towards a plasticfree and sustainable living environment.
+                            She is always ready to offer her support and guidance to promote a cleaner and greener world.</p>
+                    </div>
+                </div>
+                
+                <div id="team">
+                    <div id="profiles">
+                        <img id="imageresize" src="../img/Sridhar K.png"/>
+                    </div>
+            
+                    <div id="data">
+                        <h2>Sridhar K</h2><br>
+                        <p id="cardText" style="text-align:justify" class="merienda">Mr. K. Sridhar completed his Bachelor of Engineering in I.P.E from Bangalore Institute 
+                            of Technologies, Bangalore University. He started his career by working with some of the top 
+                            Engineering industries. It gave him immense knowledge in capturing excellent managerial capabilities, 
+                            and his foresight made him a successful businessman. He joined hands with like-minded people to do 
+                            good work in the education and I.T. sector and wanted to bring in positive societal changes. 
+                            His vision is to empower urban and rural towns and villages in India by bringing modern technologies 
+                            and digitally empowered classrooms to their doorstep.</p>
+                    </div>
+                </div>
+
+                <div id="team">
+                    <div id="profile">
+                        <img id="imageresize" src="../img/venkat rami reddy.png"/>
+                    </div>
+            
+                    <div id="data">
+                        <h2>Venkat Rami Reddy</h2><br>
+                        
+                        <p id="cardText" style="text-align:justify" class="merienda">Mr. Venkat Rami Reddy N, hailing from Kakinada,
+                            India, completed his Master of Technology from J.N.T.U. and gained tremendous
+                            knowledge in marketing, sales, and communication. He worked in Deloitte for five
+                            years and contributed his expertise to Kaktus Info Solution as a Quality
+                            Analyst. However, he always wanted to come back to India, construct a stage for
+                            learners, and make noteworthy contributions to the Indian education system.</p>
+                    </div>
+                </div>
+                    
+                </div>
+            <!-- </div> -->
+            <div id="marketingTeamRows" style="display: none;">
+
+                <div id="team">
+                    <div id="profile">
+                        <img id="imageresize" src="../img/sandeep agarval.png"/>
+                    </div>
+            
+                    <div id="data">
+                        <h2>Sandeep Agarval</h2>
+                        <h4 style="margin-top:2px; margin-top:'0px'" class="alignCenter">Executive Vice
+                            President (EVP) at Visionet Systems Inc., Bangalore, India</h4><br>
+                        <p id="cardText" style="text-align:justify" class="merienda">Having Industry Experience of 27+ years and worked for
+                            Happiest Minds Technologies, Mindtree, Lucent Technologies, and Tata Infotech.
+                            Successfully executed different projects/ programs/ Verticals/ Business Lines and
+                            helped many fortune 500 companies to do outsourcing and build extended quality teams
+                            and scale their business.</p>
+                    </div>
+                </div>
+                <div id="team">
+                    <div id="profile">
+                        <img id="imageresizerr" src="../img/Narayanan Duraiswami.png"/>
+                    </div>
+            
+                    <div id="dataa">
+                        <h2>Narayanan Duraiswami</h2>
+                        <h4 style="margin-top:2px; margin-top:'0px'" class="alignCenter">Senior Vice President IT & 
+                            Operations at Xoriant</h4><br>
+                        <p id="cardText" style="text-align:justify" class="merienda">Narayanan Duraiswami, is a versatile leader with a proven track record in 
+                            strategizing organizational objectives of Systems, IT and Operations Management. Narayanan 
+                            has played management roles at multiple organizations like Xoriant, Microsoft, Cisco, Chicago 
+                            Mercantile Exchange, MyndGenie, <br>Akraya and Ramco Systems, where he was responsible for Program
+                            Management, Product Development, building systems to drive business growth and efficiency. 
+                            Narayanan is a qualified Neuro-linguistic Programming Practitioner and has conducted multiple 
+                            seminars at schools and colleges to help students improve their learning abilities through NLP 
+                            techniques. He holds a <br> Mining and Mechanical engineering degree from the College of Engineering, 
+                            Guindy, Chennai.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="technicalTeamRows" style="display: none;">
+
+                <div id="team">
+                    <div id="profile">
+                        <img id="imageresize" src="../img/pranshu jain.png"/>
+                    </div>
+            
+                    <div id="data">
+                        <h2>Pranshu Jain</h2>
+                        <h4 style="margin-top:2px; margin-top:'0px'" class="alignCenter">Chief Technical Advisor
+                        </h4><br>
+                        <p id="cardText" style="text-align:justify" class="merienda">Pranshu Jain Chief Enterprise Architect at Navikenz,
+                            Bengaluru, India<br>
+                            Electrical Engineering from IIT BHU.<br />
+                            He is a solution architect and practice leader with over 25 years of experience in
+                            providing solution architecture for digital solutions and building technology
+                            practices in emerging areas.
+                            He has supported customers across Travel, Retail, CPG, Media, Technology and
+                            Manufacturing industries.</p>
+                    </div>
+                </div>
+                
+            </div>
+            <div id="designerRows" style="display: none;">
+                <div id="team">
+                    <div id="profiles">
+                        <img id="imageresizer" src="../img/ggowda (1).png"/>
+                    </div>
+            
+                    <div id="data">
+                        <h2>GOPAL GOWDA H K</h2>
+                        <h4 style="margin-top:2px; margin-top:'0px'" class="alignCenter">Chief of Business and Operations
+                        </h4><br>
+                        <p id="cardText" style="text-align:justify" class="merienda">Mr. GOPAL GOWDA H K, graduated with a Bachelor of Engineering from Bangalore University 
+                            and a Master of Technology from V.T.U., Karnataka. He has vast teaching and admin experience 
+                            with premier educational & technical institutions.  He coordinated with many entrepreneurs and 
+                            research organisations in training and personality development as well as R&D. This experience 
+                            made him passionate about teaching and guiding the engineering and technology aspirants to achieve 
+                            their goals. <br>He also worked for NGOs to establish production and marketing with proper SCM by 
+                            educating and training the human resources involved in the system. He is personally a patience 
+                            listener and best counsellor also good negotiator with convincing skills. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            function founderShow() {
+                var div = document.getElementById('founderRows').style.display = "block";
+                var div2 = document.getElementById('coFounderRows').style.display = "none";
+                var div2 = document.getElementById('marketingTeamRows').style.display = "none";
+                var div2 = document.getElementById('technicalTeamRows').style.display = "none";
+                var div2 = document.getElementById('designerRows').style.display = "none";
+
+                var btn = document.getElementById('founderBtnId').style.fontWeight = 700
+                var btn2 = document.getElementById('coFounderBtnId').style.fontWeight = 500
+                var btn3 = document.getElementById('markettingBtnId').style.fontWeight = 500
+                var btn4 = document.getElementById('technicalBtnId').style.fontWeight = 500
+                var btn5 = document.getElementById('designersBtnId').style.fontWeight = 500
+                // div.remove();
+            }
+            function coFounderShow() {
+                // var div = document.getElementById('myDIV');
+                // div.remove();
+                var div = document.getElementById('founderRows').style.display = "none";
+                var div2 = document.getElementById('coFounderRows').style.display = "block";
+                var div2 = document.getElementById('marketingTeamRows').style.display = "none";
+                var div2 = document.getElementById('technicalTeamRows').style.display = "none";
+                var div2 = document.getElementById('designerRows').style.display = "none";
+
+                var btn = document.getElementById('founderBtnId').style.fontWeight = 500
+                var btn2 = document.getElementById('coFounderBtnId').style.fontWeight = 700
+                var btn3 = document.getElementById('markettingBtnId').style.fontWeight = 500
+                var btn4 = document.getElementById('technicalBtnId').style.fontWeight = 500
+                var btn5 = document.getElementById('designersBtnId').style.fontWeight = 500
+            }
+            function markettersShow() {
+                // var div = document.getElementById('myDIV');
+                // div.remove();
+                var div = document.getElementById('founderRows').style.display = "none";
+                var div2 = document.getElementById('coFounderRows').style.display = "none";
+                var div2 = document.getElementById('marketingTeamRows').style.display = "block";
+                var div2 = document.getElementById('technicalTeamRows').style.display = "none";
+                var div2 = document.getElementById('designerRows').style.display = "none";
+
+                var btn = document.getElementById('founderBtnId').style.fontWeight = 500
+                var btn2 = document.getElementById('coFounderBtnId').style.fontWeight = 500
+                var btn3 = document.getElementById('markettingBtnId').style.fontWeight = 700
+                var btn4 = document.getElementById('technicalBtnId').style.fontWeight = 500
+                var btn5 = document.getElementById('designersBtnId').style.fontWeight = 500
+            }
+            function techShow() {
+                // var div = document.getElementById('myDIV');
+                // div.remove();
+                var div = document.getElementById('founderRows').style.display = "none";
+                var div2 = document.getElementById('coFounderRows').style.display = "none";
+                var div2 = document.getElementById('marketingTeamRows').style.display = "none";
+                var div2 = document.getElementById('technicalTeamRows').style.display = "block";
+                var div2 = document.getElementById('designerRows').style.display = "none";
+
+                var btn = document.getElementById('founderBtnId').style.fontWeight = 500
+                var btn2 = document.getElementById('coFounderBtnId').style.fontWeight = 500
+                var btn3 = document.getElementById('markettingBtnId').style.fontWeight = 500
+                var btn4 = document.getElementById('technicalBtnId').style.fontWeight = 700
+                var btn5 = document.getElementById('designersBtnId').style.fontWeight = 500
+            }
+            function designersShow() {
+                // var div = document.getElementById('myDIV');
+                // div.remove();
+                var div = document.getElementById('founderRows').style.display = "none";
+                var div2 = document.getElementById('coFounderRows').style.display = "none";
+                var div2 = document.getElementById('marketingTeamRows').style.display = "none";
+                var div2 = document.getElementById('technicalTeamRows').style.display = "none";
+                var div2 = document.getElementById('designerRows').style.display = "block";
+
+                var btn = document.getElementById('founderBtnId').style.fontWeight = 500
+                var btn2 = document.getElementById('coFounderBtnId').style.fontWeight = 500
+                var btn3 = document.getElementById('markettingBtnId').style.fontWeight = 500
+                var btn4 = document.getElementById('technicalBtnId').style.fontWeight = 500
+                var btn5 = document.getElementById('designersBtnId').style.fontWeight = 700
+            }
+        </script>
+    </main>
+    <footer>
+        <div class="email">
+            <div class="lw">
+                <div class="cw">
+                    <div class="flex gridlgrowsmcol" style="overflow-x: hidden;">
+                        <p data-aos="fade-right">LET US <span class="textblue">CONNECT</span> WITH EACH OTHER</p>
+                        <div class="emailinput flex" data-aos="fade-left" style="overflow-x: hidden !important;">
+                            <input type="text" placeholder="ENTER THE TEXT..." class="text-white">
+                            <a class="bgblue block">
+                                <img src="../img/email.svg" alt="email" >
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     <div class="social-buttons">
+  
+      <a href="https://www.linkedin.com/company/prola-tech" class="social-button linkedin">
+        <svg viewBox="0 -2 44 44" version="1.1" xmlns="http://www.w3.org/2000/svg"     xmlns:xlink="http://www.w3.org/1999/xlink">
+        <g id="Icons" stroke="none" stroke-width="1">
+            <g transform="translate(-702.000000, -265.000000)">
+                <path d="M746,305 L736.2754,305 L736.2754,290.9384 C736.2754,287.257796 734.754233,284.74515 731.409219,284.74515 C728.850659,284.74515 727.427799,286.440738 726.765522,288.074854 C726.517168,288.661395 726.555974,289.478453 726.555974,290.295511 L726.555974,305 L716.921919,305 C716.921919,305 717.046096,280.091247 716.921919,277.827047 L726.555974,277.827047 L726.555974,282.091631 C727.125118,280.226996 730.203669,277.565794 735.116416,277.565794 C741.21143,277.565794 746,281.474355 746,289.890824 L746,305 L746,305 Z M707.17921,274.428187 L707.117121,274.428187 C704.0127,274.428187 702,272.350964 702,269.717936 C702,267.033681 704.072201,265 707.238711,265 C710.402634,265 712.348071,267.028559 712.41016,269.710252 C712.41016,272.34328 710.402634,274.428187 707.17921,274.428187 L707.17921,274.428187 L707.17921,274.428187 Z M703.109831,277.827047 L711.685795,277.827047 L711.685795,305 L703.109831,305 L703.109831,277.827047 L703.109831,277.827047 Z" id="LinkedIn">
+    </path>
+            </g>
+        </g>
+    </svg>
+  </a>
+  <a href="https://www.facebook.com/people/Prola-Tech/100084624307595/" class="social-button facebook">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 310 310" xml:space="preserve"  >
+<g id="XMLID_834_">
+  <path id="XMLID_835_" d="M81.703,165.106h33.981V305c0,2.762,2.238,5,5,5h57.616c2.762,0,5-2.238,5-5V165.765h39.064
+    c2.54,0,4.677-1.906,4.967-4.429l5.933-51.502c0.163-1.417-0.286-2.836-1.234-3.899c-0.949-1.064-2.307-1.673-3.732-1.673h-44.996
+    V71.978c0-9.732,5.24-14.667,15.576-14.667c1.473,0,29.42,0,29.42,0c2.762,0,5-2.239,5-5V5.037c0-2.762-2.238-5-5-5h-40.545
+    C187.467,0.023,186.832,0,185.896,0c-7.035,0-31.488,1.381-50.804,19.151c-21.402,19.692-18.427,43.27-17.716,47.358v37.752H81.703
+    c-2.762,0-5,2.238-5,5v50.844C76.703,162.867,78.941,165.106,81.703,165.106z"></path>
+</g>
+</svg> 
+  </a>
+  <a href="https://www.instagram.com/prola_lms/" class="social-button instagram">
+    <svg width="800px" height="800px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Page-1" stroke="none" stroke-width="1">
+        <g id="Dribbble-Light-Preview" transform="translate(-340.000000, -7439.000000)">
+            <g id="icons" transform="translate(56.000000, 160.000000)">
+                <path d="M289.869652,7279.12273 C288.241769,7279.19618 286.830805,7279.5942 285.691486,7280.72871 C284.548187,7281.86918 284.155147,7283.28558 284.081514,7284.89653 C284.035742,7285.90201 283.768077,7293.49818 284.544207,7295.49028 C285.067597,7296.83422 286.098457,7297.86749 287.454694,7298.39256 C288.087538,7298.63872 288.809936,7298.80547 289.869652,7298.85411 C298.730467,7299.25511 302.015089,7299.03674 303.400182,7295.49028 C303.645956,7294.859 303.815113,7294.1374 303.86188,7293.08031 C304.26686,7284.19677 303.796207,7282.27117 302.251908,7280.72871 C301.027016,7279.50685 299.5862,7278.67508 289.869652,7279.12273 M289.951245,7297.06748 C288.981083,7297.0238 288.454707,7296.86201 288.103459,7296.72603 C287.219865,7296.3826 286.556174,7295.72155 286.214876,7294.84312 C285.623823,7293.32944 285.819846,7286.14023 285.872583,7284.97693 C285.924325,7283.83745 286.155174,7282.79624 286.959165,7281.99226 C287.954203,7280.99968 289.239792,7280.51332 297.993144,7280.90837 C299.135448,7280.95998 300.179243,7281.19026 300.985224,7281.99226 C301.980262,7282.98483 302.473801,7284.28014 302.071806,7292.99991 C302.028024,7293.96767 301.865833,7294.49274 301.729513,7294.84312 C300.829003,7297.15085 298.757333,7297.47145 289.951245,7297.06748 M298.089663,7283.68956 C298.089663,7284.34665 298.623998,7284.88065 299.283709,7284.88065 C299.943419,7284.88065 300.47875,7284.34665 300.47875,7283.68956 C300.47875,7283.03248 299.943419,7282.49847 299.283709,7282.49847 C298.623998,7282.49847 298.089663,7283.03248 298.089663,7283.68956 M288.862673,7288.98792 C288.862673,7291.80286 291.150266,7294.08479 293.972194,7294.08479 C296.794123,7294.08479 299.081716,7291.80286 299.081716,7288.98792 C299.081716,7286.17298 296.794123,7283.89205 293.972194,7283.89205 C291.150266,7283.89205 288.862673,7286.17298 288.862673,7288.98792 M290.655732,7288.98792 C290.655732,7287.16159 292.140329,7285.67967 293.972194,7285.67967 C295.80406,7285.67967 297.288657,7287.16159 297.288657,7288.98792 C297.288657,7290.81525 295.80406,7292.29716 293.972194,7292.29716 C292.140329,7292.29716 290.655732,7290.81525 290.655732,7288.98792" id="instagram-[#167]">
+
+</path>
+            </g>
+        </g>
+    </g>
+</svg>
+  </a>
+</div>
+        <div class="slab1">
+            <div class="lw">
+                <div class="cw">
+                    <p class="textwhite textcenter title relative" data-aos="zoom-in">Prola Tech</p>
+                    <p class="textwhite textcenter address">
+                        <b>Toll-Free Number:</b>
+                        18008890734
+                        <br>
+                        <b>Address :</b> #7, 3rd floor, 12th Cross Road, 1st Phase, Ideal Homes Township, Near Global
+                        Village Tech Park, RR Nagar, Bengaluru, Karnataka 560098
+                    </p>
+                    <!-- <p class="textwhite textcenter number">+91 987 654 3210</p> -->
+                  
+                </div>
+            </div>
+        </div>
+        <div class="slab2">
+            <div class="lw">
+                <div class="cw">
+                    <p class="textwhite textcenter" data-aos="zoom-in">Quick Links</p>
+                    <div class="qklink flex gridlgrowsmcol">
+                        <a href="about.html" class="textwhite inlineblock active">About Us </a>
+                        <a href="http://prolaskool.com/" class="textwhite inlineblock" target="_blank">PRODUCTS</a>
+                        <a href="services.html" class="textwhite inlineblock">Services</a>
+                        <a href="portfolio.html" class="textwhite inlineblock">Portfolio</a>
+                        <a href="blog.html" class="textwhite inlineblock">Blog</a>
+                        <a href="contact.html" class="textwhite inlineblock">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slab3 textwhite textcenter">
+            <p> @ All Rights Reserved. 2025 </p>
+        </div>
+    </footer>
+</body>
+
+<script src="https://code.jquery.com/jquery-2.2.4.min.js"
+    integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+<script src="../bundle/js/scripts.min.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+   AOS.init(
+    duration=1200,
+   );
+</script>
+</html>
